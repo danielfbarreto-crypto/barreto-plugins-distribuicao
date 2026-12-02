@@ -2,19 +2,23 @@
 
 [Voltar à central](../../README.md) · [Instalação](../../INSTALACAO.md) · [Ajuda](../../SUPORTE.md)
 
-**Oito botões para modelar, quantificar e documentar piso tátil no Revit 2025, com pyRevit.**
+**Oito botões para modelar, quantificar e documentar piso tátil no Revit 2025 e 2026, com pyRevit.**
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ACE — V02](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02)
+### [Baixar distribuição BE-ACE — V03](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03)
 
-**HOMOLOGAÇÃO — teste controlado, sem liberação geral.** Em Assets, baixe **BE-ACE-V02.zip**. O pacote contém instalador BAT e os oito guias em A4/mobile, PDF/PPTX (32 arquivos).
+**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V03.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat**. O pacote contém os oito botões e os oito guias em A4/mobile, PDF/PPTX (32 arquivos, iguais aos da V02).
 
-Autorização piloto até **22/11/2026 às 00:07:33 (Brasília)**; após o prazo, bloqueia até renovação administrativa. A conferência física na VPN externa e desconectado permanece pendente. O pacote não promove automaticamente a versão estável anterior.
+Autorização válida até **31/12/2026 às 23:59:59 (Brasília)**; depois, bloqueia até renovação administrativa. Cada clique confere a autorização pela rede ou VPN Barreto.
 
-**Instalador corrigido e testado pelo responsável em 10/11/2026.** Substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas e restauração em falha. Os outros plugins são preservados.
+**Novidades da V03 (02/12/2026):** mesma extensão para Revit 2025 e 2026; nova autorização assinada; identificadores de 64 bits exigidos pelo Revit 2026; mensagens claras quando falta família; ícones conferidos no padrão Barreto. Nenhuma função foi retirada. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ACE-V02.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V02/BE-ACE-V02.zip)
+O instalador substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas e restauração em falha. Os outros plugins são preservados.
+
+[Download direto: BE-ACE-V03.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V03/BE-ACE-V03.zip)
+
+[Histórico: BE-ACE V02](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02) — correção DWG de 12/11/2026, só Revit 2025.
 
 **Correção V02 — 12/11/2026:** resolvida a falha “Extensão do desenho inválida” ao exportar DWG com blocos vazios aninhados, preservando as entidades. Revisão funcional do exportador 2026.11.12.1, testada e aprovada pelo responsável.
 
@@ -79,7 +83,7 @@ Exporta pranchas selecionadas para PDF e DWG, com opções de nomes e agrupament
 - **BE-INFO:** parâmetro compartilhado oculto, com “Modelado com Propriedade Intelectual Barreto Engenharia”, nos elementos criados ou atualizados pelas rotinas de modelagem.
 - **Categoria:** Equipamento especial para as famílias oficiais e tabelas de piso tátil.
 
-Os nomes dos manuais usam V02, igual ao instalador distribuído. O conteúdo preserva as referências funcionais internas aprovadas. As orientações comuns desta homologação estão também no **COMECE-AQUI.txt** do ZIP. As famílias ficam na base corporativa, fora deste pacote.
+Os manuais desta página são os da V02: as telas e os passos não mudaram na V03. O conteúdo preserva as referências funcionais internas aprovadas. As orientações comuns desta homologação estão também no **COMECE-AQUI.txt** do ZIP. As famílias ficam na base corporativa, fora deste pacote.
 
 [Conferir versão e integridade](versao.json)
 

@@ -1,16 +1,16 @@
 # Barreto Engenharia | Central dos projetistas
 
-**Plugins para Revit 2025 / pyRevit · acesso público para consulta e download · instalação e manuais**
+**Plugins para Revit (2025 e 2026, conforme o plugin) / pyRevit · acesso público para consulta e download · instalação e manuais**
 
 Escolha o plugin abaixo. Cada página reúne apresentação, versão disponível, instalação e guias. Não é necessário instalar Git nem conhecer programação.
 
-> **Status em 12/11/2026:** BE-ACE disponível para homologação. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes. Nenhum pacote desta central está anunciado como liberação geral neste momento.
+> **Status em 02/12/2026:** BE-ACE V03 disponível para teste, no Revit 2025 e 2026. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes. Nenhum pacote desta central está anunciado como liberação geral neste momento.
 
 ## Escolha seu plugin
 
 | Plugin | Situação nesta central | Acesso |
 |---|---|---|
-| **Acessibilidade — BE-ACE** | **V02 · correção DWG** | [Conhecer os oito botões e baixar](plugins/BE-ACE/README.md) |
+| **Acessibilidade — BE-ACE** | **V03 · Revit 2025 e 2026** | [Conhecer os oito botões e baixar](plugins/BE-ACE/README.md) |
 | Template | Aguardando publicação | [Ver situação](plugins/template/README.md) |
 | Família | Aguardando publicação | [Ver situação](plugins/familia/README.md) |
 | Topografia | Aguardando publicação | [Ver situação](plugins/topografia/README.md) |
@@ -24,7 +24,7 @@ Escolha o plugin abaixo. Cada página reúne apresentação, versão disponível
 1. Abra a página do plugin e confira se a versão está **Liberada** ou **Homologação**.
 2. Abra **Baixar distribuição** e escolha o ZIP do plugin em **Assets**. Os arquivos automáticos **Source code** não são instaladores.
 3. Extraia todo o ZIP, feche o Revit após tratar seus trabalhos e execute o BAT indicado.
-4. Abra o Revit 2025 e siga o manual A4 ou mobile da função.
+4. Abra o Revit (2025 ou 2026, conforme o plugin) e siga o manual A4 ou mobile da função.
 
 [Instalação e atualização](INSTALACAO.md) · [Ajuda e problemas](SUPORTE.md) · [Todas as distribuições](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases)
 

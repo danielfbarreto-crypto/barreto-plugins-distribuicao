@@ -1,18 +1,20 @@
 {
   "plugin": "BE-ACE",
-  "version": "2026.11.08.1-rc1",
-  "status": "homologacao",
+  "version": "2026.12.02.1-rc1",
+  "status": "teste",
   "revit": [
-    "2025"
+    "2025",
+    "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02",
-  "archive": "BE-ACE-V02.zip",
-  "sha256": "12bc98b46715dcbcf2c6dccc5156ba5c3f3f4cc09e651a765315cef37590922a",
-  "bytes": 6195380,
-  "source_commit": "d44859849af736253e7b408236fb00770bfa31bb",
-  "pilot_expires": "2026-11-22T00:07:33-03:00",
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03",
+  "archive": "BE-ACE-V03.zip",
+  "sha256": "87749a3866c9442e9a1a454e69fb8b65e631f7d3ca941c4b997c30e78b73df46",
+  "bytes": 6199154,
+  "source_commit": "ea55b99b7937f890994c23900ebcf1f93e1872ec",
+  "pilot_expires": "2026-12-31T23:59:59-03:00",
   "pending": [
+    "Teste dos projetistas no Revit 2025 e 2026",
     "Teste fisico VPN externa e desconectado",
     "Aprovacao para liberacao geral"
   ],
@@ -26,11 +28,8 @@
     "Limpar Arquivo",
     "Exportar PDF e DWG"
   ],
-  "public_version": "V02",
-  "installer_revision": "2026.11.10.1",
-  "installation_approved": "2026-11-10",
-  "source_commit_note": "source_commit identifica a base funcional; revisão local do instalador 2026.11.10.1 e nomenclatura V01 registradas no pacote",
-  "exporter_revision": "2026.11.12.1",
-  "correction_approved": "2026-11-12",
-  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V01"
+  "public_version": "V03",
+  "installer_revision": "2026.12.02.1",
+  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02",
+  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)"
 }

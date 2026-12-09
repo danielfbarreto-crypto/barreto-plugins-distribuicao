@@ -1,35 +1,37 @@
 {
   "plugin": "BE-ACE",
-  "version": "2026.12.02.1-rc1",
+  "version": "2026.12.03.5",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03",
-  "archive": "BE-ACE-V03.zip",
-  "sha256": "87749a3866c9442e9a1a454e69fb8b65e631f7d3ca941c4b997c30e78b73df46",
-  "bytes": 6199154,
-  "source_commit": "ea55b99b7937f890994c23900ebcf1f93e1872ec",
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04",
+  "archive": "BE-ACE-V04.zip",
+  "sha256": "264b56e28263289d95d1b4740c02f6a151ef0b30a2ba0f5c2dec4402acfdee4b",
+  "bytes": 6299889,
+  "source_commit": "725f5ec",
   "pilot_expires": "2026-12-31T23:59:59-03:00",
   "pending": [
-    "Teste dos projetistas no Revit 2025 e 2026",
-    "Teste fisico VPN externa e desconectado",
+    "Teste de Daniel e dos projetistas no Revit 2025 e 2026",
     "Aprovacao para liberacao geral"
   ],
   "buttons": [
     "Piso Alerta Porta",
     "Piso Alerta Elevador",
-    "Piso Alerta Escada",
+    "Piso Alerta Escada e Rampa",
+    "Piso Alerta Elemento Suspenso",
+    "Piso Alerta por Pontos",
     "Rota Acessível",
     "Unir Alerta à Rota",
     "Tabela Piso Tátil",
     "Limpar Arquivo",
     "Exportar PDF e DWG"
   ],
-  "public_version": "V03",
-  "installer_revision": "2026.12.02.1",
-  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02",
-  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)"
+  "public_version": "V04",
+  "installer_revision": "2026.12.03.5",
+  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03",
+  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)",
+  "manual": "https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ"
 }

@@ -2,67 +2,95 @@
 
 [Voltar à central](../../README.md) · [Instalação](../../INSTALACAO.md) · [Ajuda](../../SUPORTE.md)
 
-**Oito botões para modelar, quantificar e documentar piso tátil no Revit 2025 e 2026, com pyRevit.**
+**Dez botões para modelar, quantificar e documentar piso tátil no Revit 2025 e 2026, com pyRevit. Funcionam no modelo aberto e nos vínculos.**
+
+## Manual interativo
+
+### [Abrir o Manual BE-ACE](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ)
+
+Instalação passo a passo com lista para marcar, um capítulo por botão com prints reais e números clicáveis, e dúvidas frequentes com busca.
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ACE — V03](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03)
+### [Baixar distribuição BE-ACE — V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04)
 
-**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V03.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat**. O pacote contém os oito botões e os oito guias em A4/mobile, PDF/PPTX (32 arquivos, iguais aos da V02).
+**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V04.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat** com o Revit fechado. Uma instalação serve para o Revit 2025 e o 2026.
 
-Autorização válida até **31/12/2026 às 23:59:59 (Brasília)**; depois, bloqueia até renovação administrativa. Cada clique confere a autorização pela rede ou VPN Barreto.
+Cada clique confere a autorização pela rede ou VPN Barreto. Autorização válida até **31/12/2026 às 23:59:59 (Brasília)**.
 
-**Novidades da V03 (02/12/2026):** mesma extensão para Revit 2025 e 2026; nova autorização assinada; identificadores de 64 bits exigidos pelo Revit 2026; mensagens claras quando falta família; ícones conferidos no padrão Barreto. Nenhuma função foi retirada. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
+**Novidades da V04 (08/12/2026, versão 2026.12.03.5):**
 
-O instalador substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas e restauração em falha. Os outros plugins são preservados.
+- **Vínculos em todos os botões de modelagem:** portas, paredes, pisos, ambientes, escadas, rampas, elevadores, botoeiras e elementos suspensos podem estar no modelo aberto ou num vínculo carregado. As peças são sempre criadas no modelo aberto; o vínculo não é alterado.
+- **Dois botões novos:** Piso Alerta Elemento Suspenso e Piso Alerta por Pontos.
+- **Piso Alerta Escada e Rampa:** Tabelas 5, 6 e 7 da NBR 16537:2024, rampas com inclinação de 5% ou mais e patamares.
+- **Piso Alerta Porta:** marca por padrão só as portas prioritárias (controle de acesso, entradas e sanitários acessíveis).
+- **Piso Alerta Elevador:** alerta do lado da botoeira; o Unir liga a rota por esse lado.
+- **Rota Acessível:** encaixe nas faixas de escada e rampa, ligação entre lances e afastamento de obstáculos.
+- Conferido no Revit 2026 em 08/12/2026: autorização dos dez botões e abertura de todas as janelas num modelo real com vínculo.
 
-[Download direto: BE-ACE-V03.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V03/BE-ACE-V03.zip)
+O instalador substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas. Os outros plugins são preservados. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
+
+[Download direto: BE-ACE-V04.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V04/BE-ACE-V04.zip)
+
+[Histórico: BE-ACE V03](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03) — 02/12/2026, oito botões, primeira versão para Revit 2025 e 2026.
 
 [Histórico: BE-ACE V02](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V02) — correção DWG de 12/11/2026, só Revit 2025.
 
-**Correção V02 — 12/11/2026:** resolvida a falha “Extensão do desenho inválida” ao exportar DWG com blocos vazios aninhados, preservando as entidades. Revisão funcional do exportador 2026.11.12.1, testada e aprovada pelo responsável.
-
 [Histórico: BE-ACE V01](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V01)
 
-## Conheça os oito botões
+## Conheça os dez botões
 
-Confira a máscara antes de aplicar modelagem. O projetista continua responsável por conferir o resultado e as condições de acessibilidade do projeto.
+Confira a máscara antes de aplicar modelagem. O projetista continua responsável por conferir o resultado e as condições de acessibilidade do projeto. O passo a passo de cada botão está no [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ).
+
+### Painel Modelagem
 
 ### <img src="imagens/PisoAlertaPorta.png" width="44" height="44" alt=""> Piso Alerta Porta
 
-Seleciona portas, mostra a máscara e permite inverter o lado antes de aplicar o alerta no vão útil, a 10 cm. Preserva o alerta externo de banheiros; exclui portas de elevador.
+Lê as portas do modelo e dos vínculos, mostra a máscara e permite inverter o lado antes de aplicar o alerta no vão útil, a 10 cm. Por padrão marca só as prioritárias: controle de acesso, entradas e sanitários acessíveis.
 
 [A4 PDF](manuais/A4/Guia%20-%20Piso%20Alerta%20Porta%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Piso%20Alerta%20Porta%20-%20V02%20-%20Mobile.pdf)
 
 ### <img src="imagens/PisoAlertaElevador.png" width="44" height="44" alt=""> Piso Alerta Elevador
 
-Seleciona portas de elevador e apresenta as máscaras para conferir o lado. Aplica o alerta no vão útil, com afastamento de 25 cm.
+Lê as portas de elevador e as botoeiras do modelo e dos vínculos. Aplica o alerta no vão útil, do lado da botoeira, com afastamento de 25 cm.
 
 [A4 PDF](manuais/A4/Guia%20-%20Piso%20Alerta%20Elevador%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Piso%20Alerta%20Elevador%20-%20V02%20-%20Mobile.pdf)
 
-### <img src="imagens/PisoAlertaEscada.png" width="44" height="44" alt=""> Piso Alerta Escada
+### <img src="imagens/PisoAlertaEscada.png" width="44" height="44" alt=""> Piso Alerta Escada e Rampa
 
-Seleciona escadas e apresenta as máscaras antes e depois dos lances atendidos. Usa afastamento de 25 cm e faixa conforme o tráfego; não insere em patamares intermediários.
+Lê escadas e rampas do modelo e dos vínculos e aplica as faixas no início e no fim dos lances, conforme as Tabelas 5, 6 e 7 da NBR 16537:2024. Rampas com 5% ou mais e patamares acima de 2,10 m também recebem alerta; o botão Exigir/Dispensar resolve os casos de projeto.
 
 [A4 PDF](manuais/A4/Guia%20-%20Piso%20Alerta%20Escada%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Piso%20Alerta%20Escada%20-%20V02%20-%20Mobile.pdf)
 
+### <img src="imagens/PisoAlertaSuspenso.png" width="44" height="44" alt=""> Piso Alerta Elemento Suspenso — novo
+
+Alerta sob elementos suspensos que a bengala não detecta (extintor, hidrante, bebedouro, TV e outros salientes), conforme a NBR 16537:2024, item 6.8. Seleciona no modelo, nos vínculos ou todos da vista ativa.
+
+### <img src="imagens/PisoAlertaPontos.png" width="44" height="44" alt=""> Piso Alerta por Pontos — novo
+
+Faixa de alerta paralela a dois pontos clicados na planta, para cancelas, catracas, balcões e outros itens sem botão próprio. Você marca o 1º e o 2º ponto e clica do lado onde a faixa vai ficar (ou escolhe os dois lados). Afastamento de 0,00 a 2,00 m e prolongamento de 0,00 a 1,00 m.
+
 ### <img src="imagens/RotaAcessivelModelagem.png" width="44" height="44" alt=""> Rota Acessível
 
-Modela piso tátil direcional a partir das linhas de rota editáveis. Trata ramificações, mudanças de direção e alertas previstos, com prévia antes de aplicar.
+Modela piso tátil direcional a partir das linhas de rota editáveis, inclusive sobre pisos de vínculos. Trata ramificações, mudanças de direção, encaixe nas faixas de escada e rampa e afastamento de obstáculos, com prévia antes de aplicar.
 
 [A4 PDF](manuais/A4/Guia%20-%20Rota%20Acess%C3%ADvel%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Rota%20Acess%C3%ADvel%20-%20V02%20-%20Mobile.pdf)
 
 ### <img src="imagens/UnirAlertaRota.png" width="44" height="44" alt=""> Unir Alerta à Rota
 
-Identifica automaticamente ligações entre alertas e rotas. Mostra a prévia e aplica após confirmação, respeitando impedimentos como paredes, ambiguidades e falta de apoio.
+Identifica as ligações entre alertas e rotas. Mostra a prévia e aplica após confirmação, respeitando paredes, ambiguidades e falta de apoio. No elevador, liga pelo lado da botoeira.
 
 [A4 PDF](manuais/A4/Guia%20-%20Unir%20Alerta%20%C3%A0%20Rota%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Unir%20Alerta%20%C3%A0%20Rota%20-%20V02%20-%20Mobile.pdf)
+
+### Painel Tabelas
 
 ### <img src="imagens/TabelaPisoTatil.png" width="44" height="44" alt=""> Tabela Piso Tátil
 
 Cria ou atualiza seis tabelas de Equipamento especial, filtradas somente por BE-CATEGORIA. As três de orçamento têm BE-ID e uma linha por elemento; as demais são consolidadas.
 
 [A4 PDF](manuais/A4/Guia%20-%20Tabela%20Piso%20T%C3%A1til%20-%20V02%20-%20A4.pdf) · [Mobile PDF](manuais/Mobile/Guia%20-%20Tabela%20Piso%20T%C3%A1til%20-%20V02%20-%20Mobile.pdf)
+
+### Painel Documentação
 
 ### <img src="imagens/LimparArquivo.png" width="44" height="44" alt=""> Limpar Arquivo
 
@@ -82,8 +110,8 @@ Exporta pranchas selecionadas para PDF e DWG, com opções de nomes e agrupament
 - **BE-AMBIENTE:** nome simples do pavimento, como TÉRREO ou 1º PAVIMENTO.
 - **BE-INFO:** parâmetro compartilhado oculto, com “Modelado com Propriedade Intelectual Barreto Engenharia”, nos elementos criados ou atualizados pelas rotinas de modelagem.
 - **Categoria:** Equipamento especial para as famílias oficiais e tabelas de piso tátil.
+- **Nível N.A.:** as peças ficam no nível de piso acabado do pavimento (nome com N.A. ou Acabado), com deslocamento zero.
 
-Os manuais desta página são os da V02: as telas e os passos não mudaram na V03. O conteúdo preserva as referências funcionais internas aprovadas. As orientações comuns desta homologação estão também no **COMECE-AQUI.txt** do ZIP. As famílias ficam na base corporativa, fora deste pacote.
+Os guias em PDF desta página são os da V02: valem para os botões que já existiam, mas não mostram as opções de vínculo nem os dois botões novos. O [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ) está atualizado para a V04. As famílias ficam na base corporativa, fora deste pacote.
 
 [Conferir versão e integridade](versao.json)
-

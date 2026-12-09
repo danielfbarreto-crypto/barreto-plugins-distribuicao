@@ -12,13 +12,21 @@ Instalação passo a passo com lista para marcar, um capítulo por botão com pr
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ACE — V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04)
+### [Baixar distribuição BE-ACE — V05](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V05)
 
-**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V04.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat** com o Revit fechado. Uma instalação serve para o Revit 2025 e o 2026.
+**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V05.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat** com o Revit fechado. Uma instalação serve para o Revit 2025 e o 2026.
 
 Cada clique confere a autorização pela rede ou VPN Barreto. Autorização válida até **31/12/2026 às 23:59:59 (Brasília)**.
 
-**Novidades da V04 (08/12/2026, versão 2026.12.03.5):**
+**Novidades da V05 (09/12/2026, versão 2026.12.03.6):**
+
+- **Aplicar mostra o motivo numa janela de aviso.** Antes, quando nada podia ser aplicado, o motivo ficava só numa linha vermelha pequena e parecia que o botão "não fazia nada". Vale para todos os botões com Aplicar.
+- **Nada marcado:** no Piso Alerta Porta e no Elevador o aviso diz quantas portas estão aptas, em Revisar ou em Conflito, e lembra que por padrão só as prioritárias vêm marcadas.
+- **Máscara atualizada:** se você mudou cor, material, largura ou lado, o aviso pede para clicar em Aplicar de novo.
+
+**Deu erro?** Aperte **Shift + tecla do Windows + S**, arraste em volta da mensagem, abra o WhatsApp de Daniel Barreto, cole com **Ctrl + V** e envie, dizendo o nome do arquivo e o botão usado. O passo a passo está no fim do manual.
+
+**Novidades da V04 (08/12/2026, versão 2026.12.03.5), que continuam na V05:**
 
 - **Vínculos em todos os botões de modelagem:** portas, paredes, pisos, ambientes, escadas, rampas, elevadores, botoeiras e elementos suspensos podem estar no modelo aberto ou num vínculo carregado. As peças são sempre criadas no modelo aberto; o vínculo não é alterado.
 - **Dois botões novos:** Piso Alerta Elemento Suspenso e Piso Alerta por Pontos.
@@ -30,7 +38,9 @@ Cada clique confere a autorização pela rede ou VPN Barreto. Autorização vál
 
 O instalador substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas. Os outros plugins são preservados. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ACE-V04.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V04/BE-ACE-V04.zip)
+[Download direto: BE-ACE-V05.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V05/BE-ACE-V05.zip)
+
+[Histórico: BE-ACE V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04) — 08/12/2026, dez botões, modelo e vínculos.
 
 [Histórico: BE-ACE V03](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03) — 02/12/2026, oito botões, primeira versão para Revit 2025 e 2026.
 
@@ -112,6 +122,6 @@ Exporta pranchas selecionadas para PDF e DWG, com opções de nomes e agrupament
 - **Categoria:** Equipamento especial para as famílias oficiais e tabelas de piso tátil.
 - **Nível N.A.:** as peças ficam no nível de piso acabado do pavimento (nome com N.A. ou Acabado), com deslocamento zero.
 
-Os guias em PDF desta página são os da V02: valem para os botões que já existiam, mas não mostram as opções de vínculo nem os dois botões novos. O [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ) está atualizado para a V04. As famílias ficam na base corporativa, fora deste pacote.
+Os guias em PDF desta página são os da V02: valem para os botões que já existiam, mas não mostram as opções de vínculo nem os dois botões novos. O [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ) está atualizado para a V05. As famílias ficam na base corporativa, fora deste pacote.
 
 [Conferir versão e integridade](versao.json)

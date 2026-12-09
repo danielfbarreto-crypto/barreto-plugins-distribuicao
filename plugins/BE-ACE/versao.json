@@ -1,16 +1,16 @@
 {
   "plugin": "BE-ACE",
-  "version": "2026.12.03.5",
+  "version": "2026.12.03.6",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04",
-  "archive": "BE-ACE-V04.zip",
-  "sha256": "264b56e28263289d95d1b4740c02f6a151ef0b30a2ba0f5c2dec4402acfdee4b",
-  "bytes": 6299889,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V05",
+  "archive": "BE-ACE-V05.zip",
+  "sha256": "cf86483ae322fb57467a734ee60172d8e7a751205f8efbf1ef891306ffc60916",
+  "bytes": 6300706,
   "source_commit": "725f5ec",
   "pilot_expires": "2026-12-31T23:59:59-03:00",
   "pending": [
@@ -29,9 +29,9 @@
     "Limpar Arquivo",
     "Exportar PDF e DWG"
   ],
-  "public_version": "V04",
-  "installer_revision": "2026.12.03.5",
-  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V03",
+  "public_version": "V05",
+  "installer_revision": "2026.12.03.6",
+  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V04",
   "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)",
   "manual": "https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ"
 }

@@ -1,18 +1,18 @@
 {
   "plugin": "BE-ORC",
   "version": "2026.12.06.1-rc1",
-  "installer_revision": "r17",
-  "public_version": "V01",
+  "installer_revision": "r18",
+  "public_version": "V02",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V01",
-  "archive": "BE-ORC-V01.zip",
-  "sha256": "819b13e116116a586bc432129d6da10406657c1c2b420e00344f582553bbe7b5",
-  "bytes": 1535771,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V02",
+  "archive": "BE-ORC-V02.zip",
+  "sha256": "9f3f3fd9fe966a108ac249d9a2cb60145bc248b5bc7ceab20d1564f219796186",
+  "bytes": 1544112,
   "buttons": [
     "Criar Parâmetro",
     "Quantitativo",
@@ -23,7 +23,10 @@
   "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1",
   "pending": [
     "Teste dos projetistas no Revit 2025 e 2026",
-    "Guias A4 e mobile",
     "Aprovacao para liberacao geral"
+  ],
+  "manual": "https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW",
+  "changes": [
+    "Exportacao com tres opcoes: Do orcamento, Em prancha e Escolher"
   ]
 }

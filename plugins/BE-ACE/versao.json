@@ -1,17 +1,17 @@
 {
   "plugin": "BE-ACE",
-  "version": "2026.12.03.7",
+  "version": "2026.12.03.10",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V06",
-  "archive": "BE-ACE-V06.zip",
-  "sha256": "1fd1117cd7c502dbe4e7ed46256ca598e9e55dd1fa45ce16972103f1021ca62d",
-  "bytes": 6301872,
-  "source_commit": "27eba4c",
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V07",
+  "archive": "BE-ACE-V07.zip",
+  "sha256": "404dd55bf9918ce58dbd07203280a7dddb4489b84e0cdaece2a1e46f5fd8661d",
+  "bytes": 6314020,
+  "source_commit": "34c0843",
   "pilot_expires": "2026-12-31T23:59:59-03:00",
   "pending": [
     "Teste de Daniel e dos projetistas no Revit 2025 e 2026",
@@ -29,9 +29,9 @@
     "Limpar Arquivo",
     "Exportar PDF e DWG"
   ],
-  "public_version": "V06",
-  "installer_revision": "2026.12.03.7",
-  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V05",
+  "public_version": "V07",
+  "installer_revision": "2026.12.03.10",
+  "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V06",
   "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)",
   "manual": "https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ"
 }

@@ -12,17 +12,23 @@ Instalação passo a passo com lista para marcar, um capítulo por botão com pr
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ACE — V08](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V08)
+### [Baixar distribuição BE-ACE — V09](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V09)
 
-**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V08.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat** com o Revit fechado. Uma instalação serve para o Revit 2025 e o 2026.
+**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ACE-V09.zip**. Extraia tudo e execute **BE-ACE pyRevit\INSTALAR-BE-ACE.bat** com o Revit fechado. Uma instalação serve para o Revit 2025 e o 2026.
 
 Cada clique confere a autorização pela rede ou VPN Barreto. Autorização válida até **31/12/2026 às 23:59:59 (Brasília)**.
 
-**Novidades da V08 (11/12/2026, versão 2026.12.03.11):**
+**Novidades da V09 (11/12/2026, versão 2026.12.03.12):**
+
+- **Rota Acessível começa com peça inteira depois da curva.** O direcional parte da borda do alerta do encontro; a peça cortada fica na outra ponta do trecho. O botão Inverter sentido leva o corte para a outra ponta.
+- **Prévia com cor e número.** Cada faixa aparece na planta com uma cor e um número, iguais aos da coluna Nº da tabela; faixa a revisar tem contorno vermelho grosso.
+- **Mostrar a revisar**, **Mostrar todas** e **Mostrar** em cada linha, nos sete botões de modelagem: a planta mostra as faixas e ESC volta para a janela do plugin.
+
+**Novidades da V08 (11/12/2026, versão 2026.12.03.11), que continuam na V09:**
 
 - **Rota Acessível voltou a funcionar.** A prévia parava com o aviso "Local variable 'obstacles' referenced before assignment". Corrigido e conferido no Revit 2026 e no 2025: trechos retos e em L aplicados, prévia seguinte como "Coberto" e peça apagada volta como "Apto".
 
-**Novidades da V07 (10/12/2026, versão 2026.12.03.10), que continuam na V08:**
+**Novidades da V07 (10/12/2026, versão 2026.12.03.10), que continuam na V09:**
 
 - **Faixa mexida à mão não trava mais o botão.** Em todos os botões de modelagem (Porta, Elevador, Escada e Rampa, Rota Acessível, Unir Alerta à Rota e Elemento Suspenso), uma faixa movida ou editada à mão só pede ação na própria linha; o resto do lote é aplicado. Faixa apagada (toda ou em parte) volta desmarcada e é refeita quando você marca a linha.
 - **Elemento Suspenso refaz só o que falta**, sem duplicar as peças que ficaram.
@@ -33,14 +39,14 @@ Cada clique confere a autorização pela rede ou VPN Barreto. Autorização vál
 - **Modelo central:** o botão avisa antes de mexer se um elemento está em uso por outro usuário ou desatualizado.
 - Nomes claros no Desfazer (Ctrl+Z) e registro de erro com data, versão do Revit e botão. Conferido em 10/12/2026 no Revit 2026 e no 2025, em modelos reais com vínculo.
 
-**Novidades da V06 (09/12/2026, versão 2026.12.03.7), que continuam na V08:**
+**Novidades da V06 (09/12/2026, versão 2026.12.03.7), que continuam na V09:**
 
 - **Não precisa mais de nível N.A.** Em todos os botões, a faixa fica no nível onde encosta: o nível do modelo aberto mais próximo da cota do piso (até 0,30 m), com qualquer nome. Sem nenhum perto, vale o mais alto abaixo do piso; numa rampa externa abaixo de todos os níveis, vale o mais baixo.
 - **Piso inclinado no Piso Alerta Escada e Rampa.** Rampas modeladas como piso inclinado (5% ou mais) entram na lista como "Piso inclinado" e podem ser selecionadas junto com escadas e rampas, no modelo ou no vínculo.
 - **Aplicar sempre explica.** No Piso Alerta Porta, o Aplicar fica ativo sempre que há portas na lista; se nenhuma estiver apta, o aviso mostra o motivo de cada porta em Revisar.
 - Conferido no Revit 2026 em 09/12/2026 num modelo real com vínculo: portas sem erro de nível e quatro rampas do vínculo reconhecidas como piso inclinado.
 
-**Novidades da V05 (09/12/2026, versão 2026.12.03.6), que continuam na V08:**
+**Novidades da V05 (09/12/2026, versão 2026.12.03.6), que continuam na V09:**
 
 - **Aplicar mostra o motivo numa janela de aviso.** Antes, quando nada podia ser aplicado, o motivo ficava só numa linha vermelha pequena e parecia que o botão "não fazia nada". Vale para todos os botões com Aplicar.
 - **Nada marcado:** no Piso Alerta Porta e no Elevador o aviso diz quantas portas estão aptas, em Revisar ou em Conflito, e lembra que por padrão só as prioritárias vêm marcadas.
@@ -48,7 +54,7 @@ Cada clique confere a autorização pela rede ou VPN Barreto. Autorização vál
 
 **Deu erro?** Aperte **Shift + tecla do Windows + S**, arraste em volta da mensagem, abra o WhatsApp de Daniel Barreto, cole com **Ctrl + V** e envie, dizendo o nome do arquivo e o botão usado. O passo a passo está no fim do manual.
 
-**Novidades da V04 (08/12/2026, versão 2026.12.03.5), que continuam na V08:**
+**Novidades da V04 (08/12/2026, versão 2026.12.03.5), que continuam na V09:**
 
 - **Vínculos em todos os botões de modelagem:** portas, paredes, pisos, ambientes, escadas, rampas, elevadores, botoeiras e elementos suspensos podem estar no modelo aberto ou num vínculo carregado. As peças são sempre criadas no modelo aberto; o vínculo não é alterado.
 - **Dois botões novos:** Piso Alerta Elemento Suspenso e Piso Alerta por Pontos.
@@ -60,7 +66,9 @@ Cada clique confere a autorização pela rede ou VPN Barreto. Autorização vál
 
 O instalador substitui integralmente o BE-ACE anterior, com backup fora das extensões ativas. Os outros plugins são preservados. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ACE-V08.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V08/BE-ACE-V08.zip)
+[Download direto: BE-ACE-V09.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ACE-V09/BE-ACE-V09.zip)
+
+[Histórico: BE-ACE V08](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V08) — 11/12/2026, Rota Acessível voltou a funcionar.
 
 [Histórico: BE-ACE V07](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V07) — 10/12/2026, faixa mexida à mão não trava e botão Mostrar (a Rota Acessível não funcionava nesta versão).
 
@@ -150,6 +158,6 @@ Exporta pranchas selecionadas para PDF e DWG, com opções de nomes e agrupament
 - **Categoria:** Equipamento especial para as famílias oficiais e tabelas de piso tátil.
 - **Nível:** as peças ficam na cota medida do piso, associadas ao nível onde encostam (o mais próximo da cota do piso, qualquer nome).
 
-Os guias em PDF desta página são os da V02: valem para os botões que já existiam, mas não mostram as opções de vínculo nem os dois botões novos. O [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ) está atualizado para a V08. As famílias ficam na base corporativa, fora deste pacote.
+Os guias em PDF desta página são os da V02: valem para os botões que já existiam, mas não mostram as opções de vínculo nem os dois botões novos. O [manual interativo](https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ) está atualizado para a V09. As famílias ficam na base corporativa, fora deste pacote.
 
 [Conferir versão e integridade](versao.json)

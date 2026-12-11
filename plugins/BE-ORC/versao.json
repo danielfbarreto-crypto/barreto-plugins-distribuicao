@@ -1,18 +1,18 @@
 {
   "plugin": "BE-ORC",
   "version": "2026.12.06.1-rc1",
-  "installer_revision": "r18",
-  "public_version": "V02",
+  "installer_revision": "r19",
+  "public_version": "V03",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V02",
-  "archive": "BE-ORC-V02.zip",
-  "sha256": "9f3f3fd9fe966a108ac249d9a2cb60145bc248b5bc7ceab20d1564f219796186",
-  "bytes": 1544112,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V03",
+  "archive": "BE-ORC-V03.zip",
+  "sha256": "9585b4f9be129feb815c0dfa817e4f21c0210043fe285b9d0e3a588c47fcb2ef",
+  "bytes": 1542876,
   "buttons": [
     "Criar Parâmetro",
     "Quantitativo",
@@ -27,6 +27,7 @@
   ],
   "manual": "https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW",
   "changes": [
-    "Exportacao com tres opcoes: Do orcamento, Em prancha e Escolher"
+    "Tabelas: toda tabela em prancha ganha a copia - ORCAMENTO, de qualquer categoria e nome; so fica fora a tabela sem nenhuma peca",
+    "V02: Exportacao com tres opcoes: Do orcamento, Em prancha e Escolher"
   ]
 }

@@ -12,17 +12,19 @@ Instalação passo a passo com lista para marcar, os cinco botões com prints re
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ORC — V02](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V02)
+### [Baixar distribuição BE-ORC — V03](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V03)
 
-**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ORC-V02.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
+**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ORC-V03.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
 
 **Antes:** tenha o pyRevit instalado (versão atual 7.1.0; o instalador BE-ORC não instala o pyRevit). Baixe [pyRevit_7.1.0.26319_signed.exe](https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_signed.exe), que instala só para o seu usuário, sem administrador. Feche o Revit, instale, abra o Revit uma vez e feche antes de rodar o INSTALAR.bat.
 
 Cada clique confere a autorização pela rede ou VPN Barreto. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ORC-V02.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V02/BE-ORC-V02.zip)
+[Download direto: BE-ORC-V03.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V03/BE-ORC-V03.zip)
 
-**Novo na V02:** a Exportação tem três opções em "Quais tabelas": **Do orçamento** (cópias " - ORÇAMENTO", como na V01), **Em prancha** (todas as tabelas colocadas em prancha, mesmo sem cópia) e **Escolher** (todas as tabelas do projeto, para marcar só as que quiser). Quem tem a V01 só precisa rodar o INSTALAR.bat da V02.
+**Novo na V03 (instale já):** o botão **Tabelas** cria a cópia " - ORÇAMENTO" de **toda tabela que está em prancha**, de qualquer categoria (inclusive as de várias categorias, como "QUANTITATIVO DE MATERIAIS") e com qualquer nome; só fica fora a tabela sem nenhuma peça. Depois de instalar, rode o Tabelas de novo nos projetos em andamento. Quem tem a V01 ou a V02 só precisa rodar o INSTALAR.bat da V03.
+
+**Na V02:** a Exportação ganhou três opções em "Quais tabelas": **Do orçamento**, **Em prancha** e **Escolher**.
 
 **Deu erro ou tem sugestão?** Mande o print da mensagem para Daniel Barreto pelo WhatsApp, dizendo o nome do arquivo e o botão usado. O botão do WhatsApp está no fim do [manual](https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW).
 
@@ -42,7 +44,7 @@ Grava o BE-AMBIENTE de cada peça pela regra da disciplina: ambiente ("12 - DML"
 
 ### <img src="imagens/Tabelas.png" width="44" height="44" alt=""> Tabelas (painel Orçamento)
 
-Copia as tabelas de quantidades da disciplina **que estão em prancha**, iguais às originais, com a coluna Localização, e dá à cópia o nome da tabela mais " - ORÇAMENTO". As originais não mudam.
+Copia **toda tabela de quantidades que está em prancha**, de qualquer categoria (só fica fora a que não tem nenhuma peça), igual à original, com a coluna Localização, e dá à cópia o nome da tabela mais " - ORÇAMENTO". As originais não mudam.
 
 ### <img src="imagens/Exportacao.png" width="44" height="44" alt=""> Exportação (painel Orçamento)
 

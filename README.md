@@ -4,14 +4,14 @@
 
 Escolha o plugin abaixo. Cada página reúne apresentação, versão disponível, instalação e guias. Não é necessário instalar Git nem conhecer programação.
 
-> **Status em 15/12/2026:** BE-ACE V12 e BE-ORC V04 disponíveis para teste, no Revit 2025 e 2026. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes. Nenhum pacote desta central está anunciado como liberação geral neste momento.
+> **Status em 15/12/2026:** BE-ORC V04 **liberada** para todos (aprovada por Daniel Barreto em 15/12/2026) e BE-ACE V12 disponível para teste, no Revit 2025 e 2026. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes.
 
 ## Escolha seu plugin
 
 | Plugin | Situação nesta central | Acesso |
 |---|---|---|
 | **Acessibilidade — BE-ACE** | **V12 · teste · Revit 2025 e 2026** | [Conhecer os dez botões e baixar](plugins/BE-ACE/README.md) |
-| **Quantitativo por ambiente (Orçamento) — BE-ORC** | **V04 · teste · Revit 2025 e 2026** | [Conhecer os cinco botões e baixar](plugins/BE-ORC/README.md) |
+| **Quantitativo por ambiente (Orçamento) — BE-ORC** | **V04 · liberada · Revit 2025 e 2026** | [Conhecer os cinco botões e baixar](plugins/BE-ORC/README.md) |
 | Template | Aguardando publicação | [Ver situação](plugins/template/README.md) |
 | Família | Aguardando publicação | [Ver situação](plugins/familia/README.md) |
 | Topografia | Aguardando publicação | [Ver situação](plugins/topografia/README.md) |

@@ -14,7 +14,7 @@ Instalação passo a passo com lista para marcar, os cinco botões com prints re
 
 ### [Baixar distribuição BE-ORC — V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V04)
 
-**TESTE — Revit 2025 e 2026, sem liberação geral.** Em Assets, baixe **BE-ORC-V04.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
+**LIBERADA — Revit 2025 e 2026, para todos os projetistas (aprovada em 15/12/2026).** Em Assets, baixe **BE-ORC-V04.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
 
 **Antes:** tenha o pyRevit instalado (versão atual 7.1.0; o instalador BE-ORC não instala o pyRevit). Baixe [pyRevit_7.1.0.26319_signed.exe](https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_signed.exe), que instala só para o seu usuário, sem administrador. Feche o Revit, instale, abra o Revit uma vez e feche antes de rodar o INSTALAR.bat.
 

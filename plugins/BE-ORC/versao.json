@@ -3,7 +3,7 @@
   "version": "2026.12.06.1-rc1",
   "installer_revision": "r21",
   "public_version": "V04",
-  "status": "teste",
+  "status": "liberada",
   "revit": [
     "2025",
     "2026"
@@ -21,14 +21,13 @@
     "Conferência"
   ],
   "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1",
-  "pending": [
-    "Teste dos projetistas no Revit 2025 e 2026",
-    "Aprovacao para liberacao geral"
-  ],
+  "pending": [],
   "manual": "https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW",
   "changes": [
     "Tabelas: coluna Pavimento (nivel do Revit, centralizada) antes da Localizacao; classificacao Descricao, Pavimento e Localizacao; copias antigas ajustadas sem apagar",
     "Todos os botoes: rodar de novo num arquivo pronto diz Ja existe e esta certo",
     "V03: toda tabela em prancha ganha a copia - ORCAMENTO, de qualquer categoria e nome; so fica fora a tabela sem nenhuma peca"
-  ]
+  ],
+  "released": "2026-12-15",
+  "approval": "Daniel Barreto, 15/12/2026"
 }

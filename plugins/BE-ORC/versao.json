@@ -1,18 +1,18 @@
 {
   "plugin": "BE-ORC",
   "version": "2026.12.06.1-rc1",
-  "installer_revision": "r19",
-  "public_version": "V03",
+  "installer_revision": "r21",
+  "public_version": "V04",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V03",
-  "archive": "BE-ORC-V03.zip",
-  "sha256": "9585b4f9be129feb815c0dfa817e4f21c0210043fe285b9d0e3a588c47fcb2ef",
-  "bytes": 1542876,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V04",
+  "archive": "BE-ORC-V04.zip",
+  "sha256": "c5f7a0b6329de71a3afc99808205a52ff7bd43871e6317a7b0c7f821083aba04",
+  "bytes": 1561837,
   "buttons": [
     "Criar Parâmetro",
     "Quantitativo",
@@ -27,7 +27,8 @@
   ],
   "manual": "https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW",
   "changes": [
-    "Tabelas: toda tabela em prancha ganha a copia - ORCAMENTO, de qualquer categoria e nome; so fica fora a tabela sem nenhuma peca",
-    "V02: Exportacao com tres opcoes: Do orcamento, Em prancha e Escolher"
+    "Tabelas: coluna Pavimento (nivel do Revit, centralizada) antes da Localizacao; classificacao Descricao, Pavimento e Localizacao; copias antigas ajustadas sem apagar",
+    "Todos os botoes: rodar de novo num arquivo pronto diz Ja existe e esta certo",
+    "V03: toda tabela em prancha ganha a copia - ORCAMENTO, de qualquer categoria e nome; so fica fora a tabela sem nenhuma peca"
   ]
 }

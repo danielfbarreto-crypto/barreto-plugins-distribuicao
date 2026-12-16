@@ -12,6 +12,12 @@ Instalação passo a passo com lista para marcar, os cinco botões com prints re
 
 ## Distribuição disponível
 
+### [Em teste: BE-ORC — V05](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05)
+
+**PRÉ-RELEASE — Revit 2025 e 2026 (16/12/2026).** Em Assets, baixe **BE-ORC-V05.zip**, extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**, como na V04. [Download direto: BE-ORC-V05.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V05/BE-ORC-V05.zip)
+
+**Novo na V05:** a faixa **DISCIPLINA** ganha 16 disciplinas, no fim da lista: Implantação, Elevadores, Subestação, Piscina, Canteiro de Obras, Terraplenagem, Pavimentação, Contenção, Abastecimento de Água, Esgotamento Sanitário, Rede de Energia, Rede de Dados, Iluminação Pública, Sinalização Viária, Geométrico e Irrigação (siglas das pastas 03-INFRA e 04-PREDIAL). **MOD-IMP agora abre em Implantação**; a Impermeabilização é a **PDI**. Regra geral das novas: dentro de um ambiente, o ambiente; fora do prédio, PAVIMENTO - ÁREA EXTERNA; tubos, PAVIMENTO - SISTEMA. Elas rodam sem o vínculo da Arquitetura.
+
 ### [Baixar distribuição BE-ORC — V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V04)
 
 **LIBERADA — Revit 2025 e 2026, para todos os projetistas (aprovada em 15/12/2026).** Em Assets, baixe **BE-ORC-V04.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
@@ -32,7 +38,7 @@ Cada clique confere a autorização pela rede ou VPN Barreto. Teste sempre em c�
 
 ## A disciplina vem do nome do arquivo
 
-Os botões são os mesmos para todas as disciplinas. A disciplina é lida no nome do arquivo (MOD-ARQ, MOD-ELE, MOD-HIDRO, MOD-EST...) ou na pasta da disciplina, e aparece sempre no título e na faixa **DISCIPLINA** de cada janela, onde dá para trocar. Nas instalações, os ambientes vêm do vínculo da Arquitetura.
+Os botões são os mesmos para todas as disciplinas. A disciplina é lida no nome do arquivo (MOD-ARQ, MOD-ELE, MOD-HIDRO, MOD-EST...) ou na pasta da disciplina, e aparece sempre no título e na faixa **DISCIPLINA** de cada janela, onde dá para trocar. Nas instalações, os ambientes vêm do vínculo da Arquitetura. Desde a V05 também Implantação, Elevadores, Subestação, Piscina e as disciplinas de infra (CAN, TER, PAV, CONT, SAA, SES, SAE, SAD, SIP, SIN, GEO, IRR), que rodam sem o vínculo; MOD-IMP é Implantação e MOD-PDI é Impermeabilização.
 
 ## Conheça os cinco botões
 

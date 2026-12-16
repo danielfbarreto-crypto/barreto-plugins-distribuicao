@@ -29,5 +29,21 @@
     "V03: toda tabela em prancha ganha a copia - ORCAMENTO, de qualquer categoria e nome; so fica fora a tabela sem nenhuma peca"
   ],
   "released": "2026-12-15",
-  "approval": "Daniel Barreto, 15/12/2026"
+  "approval": "Daniel Barreto, 15/12/2026",
+  "pre_release": {
+    "public_version": "V05",
+    "installer_revision": "r22",
+    "version": "2026.12.06.1-rc1",
+    "status": "pre-release",
+    "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05",
+    "archive": "BE-ORC-V05.zip",
+    "sha256": "853acea40bf9094f4233c837c44205a91cba6d7d004c2f3b588f9af33dbf65b7",
+    "bytes": 1575609,
+    "published": "2026-12-16",
+    "changes": [
+      "16 disciplinas novas no fim da lista: Implantacao, Elevadores, Subestacao, Piscina e as de infra (CAN, TER, PAV, CONT, SAA, SES, SAE, SAD, SIP, SIN, GEO, IRR)",
+      "MOD-IMP = Implantacao e MOD-PDI = Impermeabilizacao, como nas IT da Barreto",
+      "Regra geral das novas: ambiente, senao PAVIMENTO - AREA EXTERNA; tubos PAVIMENTO - SISTEMA; sem exigir o vinculo da Arquitetura"
+    ]
+  }
 }

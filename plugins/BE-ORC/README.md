@@ -12,23 +12,19 @@ Instalação passo a passo com lista para marcar, os cinco botões com prints re
 
 ## Distribuição disponível
 
-### [Em teste: BE-ORC — V05](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05)
+### [Baixar distribuição BE-ORC — V05](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05)
 
-**PRÉ-RELEASE — Revit 2025 e 2026 (16/12/2026).** Em Assets, baixe **BE-ORC-V05.zip**, extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**, como na V04. [Download direto: BE-ORC-V05.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V05/BE-ORC-V05.zip)
-
-**Novo na V05:** a faixa **DISCIPLINA** ganha 16 disciplinas, no fim da lista: Implantação, Elevadores, Subestação, Piscina, Canteiro de Obras, Terraplenagem, Pavimentação, Contenção, Abastecimento de Água, Esgotamento Sanitário, Rede de Energia, Rede de Dados, Iluminação Pública, Sinalização Viária, Geométrico e Irrigação (siglas das pastas 03-INFRA e 04-PREDIAL). **MOD-IMP agora abre em Implantação**; a Impermeabilização é a **PDI**. Regra geral das novas: dentro de um ambiente, o ambiente; fora do prédio, PAVIMENTO - ÁREA EXTERNA; tubos, PAVIMENTO - SISTEMA. Elas rodam sem o vínculo da Arquitetura.
-
-### [Baixar distribuição BE-ORC — V04](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V04)
-
-**LIBERADA — Revit 2025 e 2026, para todos os projetistas (aprovada em 15/12/2026).** Em Assets, baixe **BE-ORC-V04.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
+**LIBERADA — Revit 2025 e 2026, para todos os projetistas (16/12/2026).** Em Assets, baixe **BE-ORC-V05.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
 
 **Antes:** tenha o pyRevit instalado (versão atual 7.1.0; o instalador BE-ORC não instala o pyRevit). Baixe [pyRevit_7.1.0.26319_signed.exe](https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_signed.exe), que instala só para o seu usuário, sem administrador. Feche o Revit, instale, abra o Revit uma vez e feche antes de rodar o INSTALAR.bat.
 
 Cada clique confere a autorização pela rede ou VPN Barreto. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ORC-V04.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V04/BE-ORC-V04.zip)
+[Download direto: BE-ORC-V05.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V05/BE-ORC-V05.zip)
 
-**Novo na V04 (instale já):** as tabelas " - ORÇAMENTO" ganham a coluna **Pavimento** (o nível do próprio Revit, centralizado) logo antes da **Localização**, com a classificação Descrição, Pavimento e Localização. As cópias antigas são ajustadas sozinhas, sem apagar, quando você roda o **Tabelas**. Rodar um botão de novo num arquivo pronto agora diz **"Já existe e está certo"**. Quem tem a V01, V02 ou V03 só precisa rodar o INSTALAR.bat da V04.
+**Novo na V05 (instale já):** a faixa **DISCIPLINA** ganha 16 disciplinas, no fim da lista: Implantação, Elevadores, Subestação, Piscina, Canteiro de Obras, Terraplenagem, Pavimentação, Contenção, Abastecimento de Água, Esgotamento Sanitário, Rede de Energia, Rede de Dados, Iluminação Pública, Sinalização Viária, Geométrico e Irrigação (siglas das pastas 03-INFRA e 04-PREDIAL). **MOD-IMP agora abre em Implantação**; a Impermeabilização é a **PDI**. Regra geral das novas: dentro de um ambiente, o ambiente; fora do prédio, PAVIMENTO - ÁREA EXTERNA; tubos, PAVIMENTO - SISTEMA. Elas rodam sem o vínculo da Arquitetura. Quem tem a V01 a V04 só precisa rodar o INSTALAR.bat da V05.
+
+**Na V04:** as tabelas " - ORÇAMENTO" ganham a coluna **Pavimento** (o nível do próprio Revit, centralizado) logo antes da **Localização**, com a classificação Descrição, Pavimento e Localização. As cópias antigas são ajustadas sozinhas, sem apagar, quando você roda o **Tabelas**. Rodar um botão de novo num arquivo pronto agora diz **"Já existe e está certo"**.
 
 **Na V03:** o botão **Tabelas** cria a cópia de **toda tabela que está em prancha**, de qualquer categoria e nome; só fica fora a tabela sem nenhuma peça.
 

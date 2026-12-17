@@ -1,18 +1,18 @@
 {
   "plugin": "BE-ORC",
   "version": "2026.12.06.1-rc1",
-  "installer_revision": "r22",
-  "public_version": "V05",
+  "installer_revision": "r23",
+  "public_version": "V06",
   "status": "liberada",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05",
-  "archive": "BE-ORC-V05.zip",
-  "sha256": "853acea40bf9094f4233c837c44205a91cba6d7d004c2f3b588f9af33dbf65b7",
-  "bytes": 1575609,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V06",
+  "archive": "BE-ORC-V06.zip",
+  "sha256": "0de8e915e62b7ac291b47b4a3c32753f0bfbf10a131a3b81bf5b5ac4fe5a3dec",
+  "bytes": 1584217,
   "buttons": [
     "Criar Parâmetro",
     "Quantitativo",
@@ -24,11 +24,12 @@
   "pending": [],
   "manual": "https://claude.ai/artifact/1uxHWdh4KjSmZC4jJ9Z3RW",
   "changes": [
-    "16 disciplinas novas no fim da lista: Implantacao, Elevadores, Subestacao, Piscina e as de infra (CAN, TER, PAV, CONT, SAA, SES, SAE, SAD, SIP, SIN, GEO, IRR)",
-    "MOD-IMP = Implantacao e MOD-PDI = Impermeabilizacao, como nas IT da Barreto",
-    "Regra geral das novas: ambiente, senao PAVIMENTO - AREA EXTERNA; tubos PAVIMENTO - SISTEMA; sem exigir o vinculo da Arquitetura",
-    "V04: coluna Pavimento nas tabelas - ORCAMENTO e aviso Ja existe e esta certo"
+    "Canteiro, Implantacao e infra leem todas as pecas do modelo (telhados, pilares, mobiliario, equipamentos, calhas e categorias das tabelas)",
+    "Painel e montante de parede cortina seguem a parede que os hospeda",
+    "Grupos de modelo recebem o BE-AMBIENTE e o Pavimento pelo Nivel de referencia",
+    "Tabelas - ORCAMENTO mantem a classificacao da tabela original (sem <varia>) e saem sem os elementos dos vinculos",
+    "V05: 16 disciplinas de implantacao, predial e infra; MOD-IMP = Implantacao"
   ],
-  "released": "2026-12-16",
-  "approval": "Daniel Barreto, 16/12/2026 (publicar e mensagem de instalacao aos projetistas)"
+  "released": "2026-12-17",
+  "approval": "Daniel Barreto, 17/12/2026 (publicar e atualizar tudo, depois da conferencia geral)"
 }

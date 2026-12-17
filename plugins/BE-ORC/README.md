@@ -12,17 +12,19 @@ Instalação passo a passo com lista para marcar, os cinco botões com prints re
 
 ## Distribuição disponível
 
-### [Baixar distribuição BE-ORC — V05](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V05)
+### [Baixar distribuição BE-ORC — V06](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ORC-V06)
 
-**LIBERADA — Revit 2025 e 2026, para todos os projetistas (16/12/2026).** Em Assets, baixe **BE-ORC-V05.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
+**LIBERADA — Revit 2025 e 2026, para todos os projetistas (17/12/2026).** Em Assets, baixe **BE-ORC-V06.zip**. Extraia tudo e execute **BE-ORC pyRevit\INSTALAR.bat**. O instalador troca somente a guia BE-ORC do seu usuário; os outros plugins são preservados. Com o Revit aberto, ele atualiza só o que mudou e pede **pyRevit > Reload**.
 
 **Antes:** tenha o pyRevit instalado (versão atual 7.1.0; o instalador BE-ORC não instala o pyRevit). Baixe [pyRevit_7.1.0.26319_signed.exe](https://github.com/pyrevitlabs/pyRevit/releases/download/v7.1.0.26319%2B1907/pyRevit_7.1.0.26319_signed.exe), que instala só para o seu usuário, sem administrador. Feche o Revit, instale, abra o Revit uma vez e feche antes de rodar o INSTALAR.bat.
 
 Cada clique confere a autorização pela rede ou VPN Barreto. Teste sempre em cópia do projeto: arquivo salvo no 2026 não abre no 2025.
 
-[Download direto: BE-ORC-V05.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V05/BE-ORC-V05.zip)
+[Download direto: BE-ORC-V06.zip](https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/download/BE-ORC-V06/BE-ORC-V06.zip)
 
-**Novo na V05 (instale já):** a faixa **DISCIPLINA** ganha 16 disciplinas, no fim da lista: Implantação, Elevadores, Subestação, Piscina, Canteiro de Obras, Terraplenagem, Pavimentação, Contenção, Abastecimento de Água, Esgotamento Sanitário, Rede de Energia, Rede de Dados, Iluminação Pública, Sinalização Viária, Geométrico e Irrigação (siglas das pastas 03-INFRA e 04-PREDIAL). **MOD-IMP agora abre em Implantação**; a Impermeabilização é a **PDI**. Regra geral das novas: dentro de um ambiente, o ambiente; fora do prédio, PAVIMENTO - ÁREA EXTERNA; tubos, PAVIMENTO - SISTEMA. Elas rodam sem o vínculo da Arquitetura. Quem tem a V01 a V04 só precisa rodar o INSTALAR.bat da V05.
+**Novo na V06 (instale já):** Canteiro, Implantação e infra leem **todas as peças** do modelo (telhados, pilares, mobiliário, equipamentos, calhas); painel e montante de **parede cortina** seguem a parede; **Grupos de modelo** (containers) recebem o BE-AMBIENTE e o Pavimento. As tabelas " - ORÇAMENTO" **mantêm a classificação da tabela original** (sem linhas com "<varia>") e saem **sem os elementos dos vínculos**; a tabela original não muda. Depois de instalar, rode Quantitativo e Tabelas de novo: as cópias antigas se ajustam sozinhas. Quem tem a V01 a V05 só precisa rodar o INSTALAR.bat da V06.
+
+**Na V05:** a faixa **DISCIPLINA** ganha 16 disciplinas, no fim da lista: Implantação, Elevadores, Subestação, Piscina, Canteiro de Obras, Terraplenagem, Pavimentação, Contenção, Abastecimento de Água, Esgotamento Sanitário, Rede de Energia, Rede de Dados, Iluminação Pública, Sinalização Viária, Geométrico e Irrigação (siglas das pastas 03-INFRA e 04-PREDIAL). **MOD-IMP agora abre em Implantação**; a Impermeabilização é a **PDI**. Regra geral das novas: dentro de um ambiente, o ambiente; fora do prédio, PAVIMENTO - ÁREA EXTERNA; tubos, PAVIMENTO - SISTEMA. Elas rodam sem o vínculo da Arquitetura.
 
 **Na V04:** as tabelas " - ORÇAMENTO" ganham a coluna **Pavimento** (o nível do próprio Revit, centralizado) logo antes da **Localização**, com a classificação Descrição, Pavimento e Localização. As cópias antigas são ajustadas sozinhas, sem apagar, quando você roda o **Tabelas**. Rodar um botão de novo num arquivo pronto agora diz **"Já existe e está certo"**.
 
@@ -48,7 +50,7 @@ Grava o BE-AMBIENTE de cada peça pela regra da disciplina: ambiente ("12 - DML"
 
 ### <img src="imagens/Tabelas.png" width="44" height="44" alt=""> Tabelas (painel Orçamento)
 
-Copia **toda tabela de quantidades que está em prancha**, de qualquer categoria (só fica fora a que não tem nenhuma peça), igual à original, com as colunas Pavimento (centralizada) e Localização no fim, classificada por Descrição, Pavimento e Localização, e dá à cópia o nome da tabela mais " - ORÇAMENTO". As originais não mudam. Cópias antigas são ajustadas sozinhas; rodando de novo, a janela diz "Já existe e está certa".
+Copia **toda tabela de quantidades que está em prancha**, de qualquer categoria (só fica fora a que não tem nenhuma peça), igual à original, com as colunas Pavimento (centralizada) e Localização no fim, classificada por Descrição, Pavimento e Localização (mantendo antes as classificações da tabela original), sem os elementos dos vínculos, e dá à cópia o nome da tabela mais " - ORÇAMENTO". As originais não mudam. Cópias antigas são ajustadas sozinhas; rodando de novo, a janela diz "Já existe e está certa".
 
 ### <img src="imagens/Exportacao.png" width="44" height="44" alt=""> Exportação (painel Orçamento)
 

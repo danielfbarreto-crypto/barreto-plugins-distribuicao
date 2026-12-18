@@ -10,18 +10,17 @@
   "runtime": "pyRevit",
   "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-DOC-V01",
   "archive": "BE-DOC-V01.zip",
-  "sha256": "ccf5044eb68c9134df2e089eea4bfea204fa744dae88db52578268b57d21601a",
-  "bytes": 835577,
+  "sha256": "867716db8f902c3e2ec2df6cb4ba1a00cd10423e0b2821ebae6aa255768ec676",
+  "bytes": 830694,
   "buttons": [
     "Salvar compactado",
     "Limpar Arquivo",
     "Exportar PDF e DWG",
     "Diagnosticar Prancha"
   ],
-  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1; arquivo 2026.12.16-DOC-16b aguardando gravação no servidor",
+  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1; BE-DOC 2026.12.16.1 autorizado no servidor",
   "standard_buttons": "botoes-padrao-3 (Exportar PDF e DWG, Limpar Arquivo)",
   "pending": [
-    "Gravar a autorização 2026.12.16-DOC-16b no servidor (ok de Daniel): até lá os botões avisam que o acesso não está autorizado",
     "Teste de Daniel no Revit 2025 e 2026"
   ],
   "manual": "https://claude.ai/artifact/7shc9XqHP6ZZUuUk8D3DLe",
@@ -29,8 +28,10 @@
     "4 botões: Salvar compactado, Limpar Arquivo, Exportar PDF e DWG, Diagnosticar Prancha",
     "Exportar PDF e DWG e Limpar Arquivo = botões padrão de todos os plugins BE (botoes-padrao-3)",
     "Proteção contra DWG pesado: acima de 80 MB ou sem memória grava o DWG nativo (por prancha) ou para (DWG único); aviso para PDF acima de 15 MB",
-    "Diagnosticar Prancha: somente leitura, mede vistas, vínculos e segmentos e grava CSV na Área de Trabalho"
+    "Diagnosticar Prancha: somente leitura, mede vistas, vínculos e segmentos e grava CSV na Área de Trabalho",
+    "18/12/2026: INSTALAR-BE-DOC.bat chama o PowerShell pelo caminho completo (PCs com o PATH sem o PowerShell) e avisa se o ZIP não foi extraído; botões sem mudança"
   ],
   "released": "2026-12-16",
-  "approval": "Daniel Barreto, 16/12/2026 (pedido para deixar público para uso)"
+  "approval": "Daniel Barreto, 16/12/2026 (pedido para deixar público para uso)",
+  "installer_fix": "2026-12-18"
 }

@@ -1,37 +1,41 @@
 {
   "plugin": "BE-DOC",
-  "version": "2026.12.16.1",
-  "public_version": "V01",
+  "version": "2026.12.18.1",
+  "public_version": "V02",
   "status": "teste",
   "revit": [
     "2025",
     "2026"
   ],
   "runtime": "pyRevit",
-  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-DOC-V01",
-  "archive": "BE-DOC-V01.zip",
-  "sha256": "867716db8f902c3e2ec2df6cb4ba1a00cd10423e0b2821ebae6aa255768ec676",
-  "bytes": 830694,
+  "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-DOC-V02",
+  "archive": "BE-DOC-V02.zip",
+  "sha256": "b86b2c1ce6af97e2b1c528b1468844225b615d2fb8722d1a51f92970cd1af5ac",
+  "bytes": 845626,
   "buttons": [
     "Salvar compactado",
     "Limpar Arquivo",
     "Exportar PDF e DWG",
     "Diagnosticar Prancha"
   ],
-  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1; BE-DOC 2026.12.16.1 autorizado no servidor",
-  "standard_buttons": "botoes-padrao-3 (Exportar PDF e DWG, Limpar Arquivo)",
+  "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2), validador padrão licenca-padrao-1; BE-DOC 2026.12.18.1 autorizado no servidor",
+  "standard_buttons": "botoes-padrao-4 (Exportar PDF e DWG, Limpar Arquivo)",
+  "source_commit": "80fa3040a0397124aea614fbd2b208442ae0e6b0",
   "pending": [
     "Teste de Daniel no Revit 2025 e 2026"
   ],
   "manual": "https://claude.ai/artifact/7shc9XqHP6ZZUuUk8D3DLe",
   "changes": [
-    "4 botões: Salvar compactado, Limpar Arquivo, Exportar PDF e DWG, Diagnosticar Prancha",
-    "Exportar PDF e DWG e Limpar Arquivo = botões padrão de todos os plugins BE (botoes-padrao-3)",
-    "Proteção contra DWG pesado: acima de 80 MB ou sem memória grava o DWG nativo (por prancha) ou para (DWG único); aviso para PDF acima de 15 MB",
-    "Diagnosticar Prancha: somente leitura, mede vistas, vínculos e segmentos e grava CSV na Área de Trabalho",
-    "18/12/2026: INSTALAR-BE-DOC.bat chama o PowerShell pelo caminho completo (PCs com o PATH sem o PowerShell) e avisa se o ZIP não foi extraído; botões sem mudança"
+    "Exportar PDF e DWG (botoes-padrao-4): aviso de prancha pesada antes de exportar, com estimativa de tamanho e tempo e a família que mais pesa",
+    "DWG da prancha pesada fica de fora por padrão; o PDF sai normal",
+    "Conferência rápida opcional: famílias pesadas escondidas só durante a exportação, arquivo -CONFERENCIA, modelo não muda",
+    "Resumo final com tamanho e tempo de cada arquivo",
+    "Salvar compactado, Limpar Arquivo e Diagnosticar Prancha: só o número da versão"
   ],
-  "released": "2026-12-16",
-  "approval": "Daniel Barreto, 16/12/2026 (pedido para deixar público para uso)",
-  "installer_fix": "2026-12-18"
+  "previous": {
+    "public_version": "V01",
+    "version": "2026.12.16.1"
+  },
+  "released": "2026-12-18",
+  "approval": "Daniel Barreto, 2026-12-18 (cartão)"
 }

@@ -4,7 +4,7 @@
 
 Escolha o plugin abaixo. Cada página reúne apresentação, versão disponível, instalação e guias. Não é necessário instalar Git nem conhecer programação.
 
-> **Status em 17/12/2026:** BE-ORC V06 **liberada** para todos (17/12/2026: canteiro e infra com todas as peças, tabelas de orçamento sem "<varia>" e sem vínculos) e BE-ACE V12 e BE-DOC V01 disponíveis para teste, no Revit 2025 e 2026. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes.
+> **Status em 17/12/2026:** BE-ORC V06 **liberada** para todos (17/12/2026: canteiro e infra com todas as peças, tabelas de orçamento sem "<varia>" e sem vínculos) e BE-ACE V12 e BE-DOC V02 disponíveis para teste, no Revit 2025 e 2026. Os demais plugins estão cadastrados e aguardam conferência e publicação de seus próprios pacotes.
 
 ## Escolha seu plugin
 
@@ -17,7 +17,7 @@ Escolha o plugin abaixo. Cada página reúne apresentação, versão disponível
 | Topografia | Aguardando publicação | [Ver situação](plugins/topografia/README.md) |
 | Arquitetura | Aguardando publicação | [Ver situação](plugins/arquitetura/README.md) |
 | Elétrica | Aguardando publicação | [Ver situação](plugins/eletrica/README.md) |
-| **Documentação — BE-DOC** | **V01 · teste · Revit 2025 e 2026** | [Conhecer os quatro botões e baixar](plugins/BE-DOC/README.md) |
+| **Documentação — BE-DOC** | **V02 · teste · Revit 2025 e 2026** | [Conhecer os quatro botões e baixar](plugins/BE-DOC/README.md) |
 | Incêndio | Aguardando publicação | [Ver situação](plugins/incendio/README.md) |
 
 ## Comece por aqui

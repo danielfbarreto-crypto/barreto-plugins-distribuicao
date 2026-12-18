@@ -9,10 +9,10 @@
   "runtime": "pyRevit",
   "release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V12",
   "archive": "BE-ACE-V12.zip",
-  "sha256": "34077e6f7d6259c94667f7f5dad392d80661783119ba6ffebf3d83e4df07cd39",
-  "bytes": 6320541,
-  "source_commit": "016db57",
-  "pilot_expires": "2026-12-31T23:59:59-03:00",
+  "sha256": "8cabddc8a0aa28b559e84002d9b60b51501fbcbf1b1a2afba3e2ebf2aee6c061",
+  "bytes": 6320922,
+  "source_commit": "aa455a2",
+  "pilot_expires": "2027-12-17T23:59:59-03:00",
   "pending": [
     "Teste de Daniel e dos projetistas no Revit 2025 e 2026",
     "Aprovacao para liberacao geral"
@@ -33,5 +33,6 @@
   "installer_revision": "2026.12.03.15",
   "previous_release": "https://github.com/danielfbarreto-crypto/barreto-plugins-distribuicao/releases/tag/BE-ACE-V11",
   "authorization": "BE-AUTORIZACAO-v2 (Barreto.Autorizacao.v2)",
-  "manual": "https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ"
+  "manual": "https://claude.ai/artifact/WXoSbiBPjTGzn1JcFacXMJ",
+  "installer_fix": "18/12/2026: INSTALAR-BE-ACE.bat chama o PowerShell pelo caminho completo (PCs com o PATH do Windows alterado)"
 }
